@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/firefly-path-tile-reflection",
+  "version": "0.1.0",
+  "description": "Paint a model garden tile mosaic with selectable horizontal or vertical reflection and undo the whole mirrored edit.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "path-tile-reflection.css",
+    "path-tile-reflection.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/firefly-wedding-fan-ui.git",
+    "directory": "path-tile-reflection"
+  }
+}
