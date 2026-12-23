@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/firefly-festival-clock",
+  "version": "0.1.0",
+  "description": "Shift a simulated fictional lantern festival clock by a chosen minute offset and calculate midnight rollover.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "festival-clock.css",
+    "festival-clock.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/firefly-wedding-fan-ui.git",
+    "directory": "festival-clock"
+  }
+}
