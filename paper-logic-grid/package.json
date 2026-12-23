@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/firefly-paper-logic-grid",
+  "version": "0.1.0",
+  "description": "Mark three fictional garden items and locations in a logic grid, cycle unknown/excluded/confirmed, and undo constraint propagation.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "paper-logic-grid.css",
+    "paper-logic-grid.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/firefly-wedding-fan-ui.git",
+    "directory": "paper-logic-grid"
+  }
+}
