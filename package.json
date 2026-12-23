@@ -1,0 +1,52 @@
+{
+  "name": "@brajesh31-dev/firefly-wedding-fan-ui",
+  "version": "0.1.0",
+  "description": "25 original functional Meiji stationery components inspired by Firefly Wedding, unofficial fan UI.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "art",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "letter-composer",
+    "correspondence-tray",
+    "envelope-fit",
+    "letter-replies",
+    "paper-seal",
+    "thread-spools",
+    "folded-fan",
+    "lantern-motif",
+    "ribbon-palette",
+    "invitation-layout",
+    "festival-clock",
+    "garden-lantern-grid",
+    "firefly-pattern",
+    "pressed-flower",
+    "moon-reflection",
+    "venue-seating",
+    "guest-rsvp",
+    "venue-estimate",
+    "event-timeline",
+    "table-fabric-contrast",
+    "paper-logic-grid",
+    "garden-memory",
+    "path-tile-reflection",
+    "garden-path-map",
+    "evening-journal"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/firefly-wedding-fan-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "fan-ui",
+    "meiji-stationery",
+    "paper-crafts",
+    "garden-puzzles",
+    "accessibility"
+  ]
+}
