@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/firefly-folded-fan",
+  "version": "0.1.0",
+  "description": "Open a decorative fan with adjustable angle, rib count and paper color; export the exact geometric design.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "folded-fan.css",
+    "folded-fan.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/firefly-wedding-fan-ui.git",
+    "directory": "folded-fan"
+  }
+}
