@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/firefly-lantern-motif",
+  "version": "0.1.0",
+  "description": "Decorate a purely illustrative paper lantern with repeated geometric motifs and color; export the original SVG model, not a real lantern construction guide.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "lantern-motif.css",
+    "lantern-motif.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/firefly-wedding-fan-ui.git",
+    "directory": "lantern-motif"
+  }
+}
