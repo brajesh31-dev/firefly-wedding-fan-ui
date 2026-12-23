@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/firefly-table-fabric-contrast",
+  "version": "0.1.0",
+  "description": "Compare a digital place-card ink and paper color using an exact WCAG contrast ratio and live text specimen.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "table-fabric-contrast.css",
+    "table-fabric-contrast.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/firefly-wedding-fan-ui.git",
+    "directory": "table-fabric-contrast"
+  }
+}
