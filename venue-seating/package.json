@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/firefly-venue-seating",
+  "version": "0.1.0",
+  "description": "Assign fictional guests to two tables with individual seat capacities, prevent duplicates, move guests and undo the latest assignment.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "venue-seating.css",
+    "venue-seating.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/firefly-wedding-fan-ui.git",
+    "directory": "venue-seating"
+  }
+}
