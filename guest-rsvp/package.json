@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/firefly-guest-rsvp",
+  "version": "0.1.0",
+  "description": "Cycle fictional guest replies between awaiting, attending and declined, calculate attendance counts and export the actual record.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "guest-rsvp.css",
+    "guest-rsvp.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/firefly-wedding-fan-ui.git",
+    "directory": "guest-rsvp"
+  }
+}
