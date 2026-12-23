@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/firefly-correspondence-tray",
+  "version": "0.1.0",
+  "description": "File sample sealed correspondence into three trays, preserve the total letter count, and undo the latest filing.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "correspondence-tray.css",
+    "correspondence-tray.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/firefly-wedding-fan-ui.git",
+    "directory": "correspondence-tray"
+  }
+}
