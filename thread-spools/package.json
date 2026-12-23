@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/firefly-thread-spools",
+  "version": "0.1.0",
+  "description": "Allocate lengths of fictional embroidery thread across three decorative colors, prevent using more than the modeled stock, and undo.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "thread-spools.css",
+    "thread-spools.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/firefly-wedding-fan-ui.git",
+    "directory": "thread-spools"
+  }
+}
