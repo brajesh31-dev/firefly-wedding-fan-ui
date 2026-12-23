@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/firefly-venue-estimate",
+  "version": "0.1.0",
+  "description": "Calculate a fictional pavilion reservation estimate from hours, model tables and decorative options, producing an itemized model points receipt.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "venue-estimate.css",
+    "venue-estimate.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/firefly-wedding-fan-ui.git",
+    "directory": "venue-estimate"
+  }
+}
