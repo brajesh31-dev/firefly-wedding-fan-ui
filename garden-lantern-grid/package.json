@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/firefly-garden-lantern-grid",
+  "version": "0.1.0",
+  "description": "Arrange decorative model garden lanterns on a 4\u00d73 map while preserving a limited supply; remove lanterns and undo placements.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "garden-lantern-grid.css",
+    "garden-lantern-grid.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/firefly-wedding-fan-ui.git",
+    "directory": "garden-lantern-grid"
+  }
+}
