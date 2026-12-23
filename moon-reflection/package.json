@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/firefly-moon-reflection",
+  "version": "0.1.0",
+  "description": "Mirror an illustrative moon disk across a purely decorative pond line, adjust its vertical position and calculate the matching reflected coordinate.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "moon-reflection.css",
+    "moon-reflection.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/firefly-wedding-fan-ui.git",
+    "directory": "moon-reflection"
+  }
+}
