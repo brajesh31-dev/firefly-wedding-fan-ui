@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/firefly-garden-path-map",
+  "version": "0.1.0",
+  "description": "Find a modeled shortest route between fictional garden landmarks, close a walkway and inspect the actual alternate route.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "garden-path-map.css",
+    "garden-path-map.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/firefly-wedding-fan-ui.git",
+    "directory": "garden-path-map"
+  }
+}
