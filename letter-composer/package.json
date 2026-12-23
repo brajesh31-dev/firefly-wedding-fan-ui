@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/firefly-letter-composer",
+  "version": "0.1.0",
+  "description": "Compose a fictional stationery letter with live line and word counts, select a paper tone, and download the actual plain text.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "letter-composer.css",
+    "letter-composer.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/firefly-wedding-fan-ui.git",
+    "directory": "letter-composer"
+  }
+}
