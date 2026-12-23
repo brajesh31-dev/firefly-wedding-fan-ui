@@ -1,0 +1,3 @@
+# Firefly Wedding visual language
+
+Nocturnal indigo, pale gold firefly glows, dusty rose ink and aged cream paper evoke Meiji-era stationery and a quiet garden anthology. Each chapter features an original fan-inspired illustration plus a live model that responds to local state. Letters, paper crafts, garden and venue models are fictional; geometric and arithmetic tools are illustrative only, and the printed school records contain only fictional entries. Reversible actions, keyboard-operable controls, safe text rendering, no external requests and responsive layouts support 930, 390 and 320 px widths. Local exports are user-triggered.
