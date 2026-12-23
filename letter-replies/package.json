@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/firefly-letter-replies",
+  "version": "0.1.0",
+  "description": "Build an editable fictional back-and-forth correspondence thread, alternate speakers automatically, and undo or export the complete exchange.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "letter-replies.css",
+    "letter-replies.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/firefly-wedding-fan-ui.git",
+    "directory": "letter-replies"
+  }
+}
