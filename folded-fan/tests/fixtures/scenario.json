@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "component": "folded-fan",
+  "scenario": "Angle 20–160, rib count 3–12 and color rebuild a decorative SVG sector and evenly placed lines. Summary reports angle and ribs; Export current fan outerHTML as folded-fan.svg. No physical manufacturing or material guidance.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "100° · 7 RIBS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#angle",
+        "value": "140"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "140° · 7 RIBS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#ribs-count",
+        "value": "10"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "140° · 10 RIBS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#color",
+        "value": "#616984"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "140° · 10 RIBS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
