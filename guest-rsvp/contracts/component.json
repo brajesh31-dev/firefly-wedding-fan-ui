@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "component": "guest-rsvp",
+  "baselineCommit": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "source": {
+    "entry": "index.html",
+    "script": "guest-rsvp.js",
+    "style": "guest-rsvp.css",
+    "art": "assets/guest-rsvp.webp",
+    "sha256": {
+      "index.html": "b8d2f716358eb9fc30a0fedf719254a65861540e4ffaf922d82bcdde4798000a",
+      "guest-rsvp.js": "f46b65bc63a7c735f458dcf3d73b4f0efa6891d28013091b8dab2778cb83ce34",
+      "guest-rsvp.css": "126f9d72546698f56f7c1dcf0e7578a3ff1d2318f29408810403a43b1c97f9de",
+      "assets/guest-rsvp.webp": "f42710bf863cb442fe375cee5ae1be737018d38c2ed938e5b9dc068d3e907697"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/firefly-guest-rsvp",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": null,
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": false,
+    "availability": "held source-only"
+  },
+  "controls": [
+    {
+      "selector": "#name",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "name",
+        "maxlength": "30"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#save",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "save"
+      }
+    },
+    {
+      "selector": "#guests",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "guests",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#guests",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "guests",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#tally",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "tally",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Three fixed fictional named franchise records in JS, cyclic Awaiting→Attending→Declined→Awaiting on row button. Add trims and rejects case-insensitive duplicates, default Awaiting, input retained. Export guest-replies.json maps name/reply strings. No actual contact, invitation, attendance or personal records. Held source-only."
+}
