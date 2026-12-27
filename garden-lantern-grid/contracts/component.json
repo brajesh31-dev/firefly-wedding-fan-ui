@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "component": "garden-lantern-grid",
+  "baselineCommit": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "source": {
+    "entry": "index.html",
+    "script": "garden-lantern-grid.js",
+    "style": "garden-lantern-grid.css",
+    "art": "assets/garden-lantern-grid.webp",
+    "sha256": {
+      "index.html": "66869927524b8fe28d8a10a223c1aa3442d805eaa1121fa1e7c9f26d18c90c17",
+      "garden-lantern-grid.js": "2090b0b6b08a11e39e1d6b69d2a3e7a82ed3f009255cc76fb67dadf6a2804d8c",
+      "garden-lantern-grid.css": "7b5dbfd4fb50081eb3cf2fb4143b4b3acca590fcaa63e1bc6cad674eb80bcde6",
+      "assets/garden-lantern-grid.webp": "dff5ae60be1a7f2713de321f6c86126bc721e86c57d0846960b5c4154fa42ecd"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/firefly-garden-lantern-grid",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#kind",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "kind"
+      }
+    },
+    {
+      "selector": "#garden",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "garden",
+        "class": "garden"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#garden",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "garden",
+        "class": "garden"
+      }
+    },
+    {
+      "selector": "#stock",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "stock",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Twelve slots and supply four gold/four rose; clicking uses selected kind or Remove. Same-kind no-op, cap rejection leaves map/history intact; valid placement snapshots prior map, reset also snapshots (even empty), Undo restores prior snapshot. Stock and summary derive from current map, status can remain stale. No real lighting/equipment or construction."
+}
