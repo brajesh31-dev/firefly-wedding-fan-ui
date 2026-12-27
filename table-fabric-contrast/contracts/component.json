@@ -1,0 +1,67 @@
+{
+  "component": "table-fabric-contrast",
+  "baseline": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "package": "@brajesh31-dev/firefly-table-fabric-contrast",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "paper": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#f0d2d8"
+      }
+    },
+    "ink": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#353854"
+      }
+    },
+    "swap": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "bw": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "sample": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "ratio": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "paper": "input: native background color",
+    "ink": "input: native foreground color",
+    "swap": "click: swap selected values",
+    "bw": "click: set white paper black ink"
+  },
+  "runtime": "table-fabric-contrast.js",
+  "illustration": "assets/table-fabric-contrast.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
