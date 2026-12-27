@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "component": "correspondence-tray",
+  "scenario": "Four fixed invented letters initially in Inbox/Drafts/Filed. Move changes selected letter folder; same-folder request no-op, not snapshot. Successful move snapshots map; Undo restores prior map, disabled empty. Letter text remains fixed, summary always four. No sending, private email or real correspondence.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "4 LETTERS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#folder",
+        "value": "Filed"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 LETTERS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#file"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#trays .card:nth-child(3) h3",
+          "expected": "Filed · 2"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#trays .card:nth-child(3) h3",
+          "expected": "Filed · 1"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
