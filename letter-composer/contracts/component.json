@@ -1,0 +1,101 @@
+{
+  "component": "letter-composer",
+  "baseline": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "package": "@brajesh31-dev/firefly-letter-composer",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "to": {
+      "tag": "input",
+      "attributes": {
+        "value": "Garden friend",
+        "maxlength": "40"
+      }
+    },
+    "body": {
+      "tag": "textarea",
+      "attributes": {
+        "rows": "4",
+        "maxlength": "280"
+      }
+    },
+    "from": {
+      "tag": "input",
+      "attributes": {
+        "value": "Satoko",
+        "maxlength": "30"
+      }
+    },
+    "tone": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "#fff1d0",
+          "label": "Cream"
+        },
+        {
+          "value": "#f1d9dc",
+          "label": "Rose"
+        },
+        {
+          "value": "#e0e1ea",
+          "label": "Mist"
+        }
+      ]
+    },
+    "save": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "letter": {
+      "tag": "article",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "salutation": {
+      "tag": "small",
+      "attributes": {}
+    },
+    "preview": {
+      "tag": "p",
+      "attributes": {}
+    },
+    "sign": {
+      "tag": "p",
+      "attributes": {}
+    },
+    "count": {
+      "tag": "p",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "to": "input: mirror recipient",
+    "body": "input: mirror literal body and counts",
+    "from": "input: mirror sender",
+    "tone": "input: set background",
+    "save": "click: local plaintext download"
+  },
+  "runtime": "letter-composer.js",
+  "illustration": "assets/letter-composer.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
