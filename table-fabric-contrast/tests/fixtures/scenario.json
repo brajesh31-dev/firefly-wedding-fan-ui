@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "component": "table-fabric-contrast",
+  "scenario": "Source-specific Table Fabric Contrast native DOM transitions",
+  "initial": [
+    {
+      "kind": "count",
+      "selector": "#sample",
+      "expected": 1
+    },
+    {
+      "kind": "count",
+      "selector": "#ratio",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#bw"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#ratio",
+          "expected": "21.00:1"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "NORMAL TEXT AA"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#swap"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#ratio",
+          "expected": "21.00:1"
+        },
+        {
+          "kind": "value",
+          "selector": "#paper",
+          "expected": "#000000"
+        },
+        {
+          "kind": "value",
+          "selector": "#ink",
+          "expected": "#ffffff"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#ink",
+        "value": "#000000"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#ratio",
+          "expected": "1.00:1"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "LOW CONTRAST"
+        }
+      ]
+    }
+  ]
+}
