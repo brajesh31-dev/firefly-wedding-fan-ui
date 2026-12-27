@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/firefly-correspondence-tray",
   "version": "0.1.0",
+  "private": true,
   "description": "File sample sealed correspondence into three trays, preserve the total letter count, and undo the latest filing.",
   "license": "MIT",
   "files": [
