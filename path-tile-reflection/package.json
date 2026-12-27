@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/firefly-path-tile-reflection",
   "version": "0.1.0",
+  "private": true,
   "description": "Paint a model garden tile mosaic with selectable horizontal or vertical reflection and undo the whole mirrored edit.",
   "license": "MIT",
   "files": [
