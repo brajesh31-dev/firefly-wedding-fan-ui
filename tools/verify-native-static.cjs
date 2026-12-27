@@ -14,7 +14,7 @@ for(const slug of slugs){
  for(const id of entries)assert(html.includes('id="'+id+'"'),slug+' missing native selector '+id);
  const valid=x=>{assert(['text','count','disabled','attribute','value'].includes(x.kind)&&typeof x.selector==='string'&&Object.hasOwn(x,'expected'));if(x.kind==='attribute')assert(x.attribute||x.name);checks++};
  for(const x of f.initial)valid(x);
- for(const step of f.steps){assert(['click','fill','select','named','press'].includes(step.action.kind));assert(step.action.selector||step.action.name);assert(step.expect.length);for(const x of step.expect)valid(x);actions++}
+ for(const step of f.steps){assert(['click','fill','select','named','press'].includes(step.action.kind));assert(step.action.selector||step.action.name);if(step.action.kind==='press')assert(typeof step.action.key==='string'&&step.action.key.length>0,slug+' missing keyboard key');assert(step.expect.length);for(const x of step.expect)valid(x);actions++}
  const s=spawnSync(process.execPath,['--check',path.join(dir,slug+'.js')],{encoding:'utf8'});assert.equal(s.status,0,s.stderr);
  const test=path.join(dir,'tests/contract.test.cjs');if(fs.existsSync(test)){const r=spawnSync(process.execPath,[test],{encoding:'utf8'});assert.equal(r.status,0,r.stderr)}
 }
