@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "component": "letter-composer",
+  "scenario": "Source-specific Letter Composer native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "LOCAL LETTER"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#to",
+        "value": "Paper friend"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#salutation",
+          "expected": "Dear Paper friend,"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#from",
+        "value": "Garden club"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#sign",
+          "expected": "From Garden club"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#body",
+        "value": "Paper note\nGarden card"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#count",
+          "expected": "4 words \u00b7 22 characters \u00b7 2 lines"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#body",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#count",
+          "expected": "0 words \u00b7 0 characters \u00b7 0 lines"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#tone",
+        "value": "#f1d9dc"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "LOCAL LETTER"
+        }
+      ]
+    }
+  ]
+}
