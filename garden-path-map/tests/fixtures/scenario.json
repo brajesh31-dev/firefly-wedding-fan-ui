@@ -14,7 +14,7 @@
       "action": {
         "kind": "press",
         "selector": "#closed",
-        "value": "Space"
+        "key": "Space"
       },
       "expect": [
         {
@@ -42,7 +42,7 @@
       "action": {
         "kind": "press",
         "selector": "#closed",
-        "value": "Space"
+        "key": "Space"
       },
       "expect": [
         {
