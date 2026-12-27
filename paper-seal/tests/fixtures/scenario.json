@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "component": "paper-seal",
+  "scenario": "Source-specific Paper Seal native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "DECORATIVE SEAL"
+    },
+    {
+      "kind": "count",
+      "selector": "#motif ellipse",
+      "expected": 6
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#name",
+        "value": "ab"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#initial",
+          "expected": "AB"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shape",
+        "value": "Diamond"
+      },
+      "expect": [
+        {
+          "kind": "count",
+          "selector": "#motif path",
+          "expected": 1
+        },
+        {
+          "kind": "count",
+          "selector": "#motif ellipse",
+          "expected": 0
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shape",
+        "value": "Circles"
+      },
+      "expect": [
+        {
+          "kind": "count",
+          "selector": "#motif circle",
+          "expected": 5
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#ink",
+        "value": "#494b73"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#initial",
+          "name": "fill",
+          "expected": "#494b73"
+        }
+      ]
+    }
+  ]
+}
