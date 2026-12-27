@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/firefly-folded-fan",
   "version": "0.1.0",
+  "private": true,
   "description": "Open a decorative fan with adjustable angle, rib count and paper color; export the exact geometric design.",
   "license": "MIT",
   "files": [
