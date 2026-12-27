@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "component": "garden-memory",
+  "baselineCommit": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "source": {
+    "entry": "index.html",
+    "script": "garden-memory.js",
+    "style": "garden-memory.css",
+    "art": "assets/garden-memory.webp",
+    "sha256": {
+      "index.html": "00d1018ff117b1efad058668d434bebc8318f30837d2c6c723995d2e6294bfb4",
+      "garden-memory.js": "0faf568ef6954a5c6347a3bef165bab8ca4591843940c9a3c35e6e9563950f3a",
+      "garden-memory.css": "1fb206ca0d20d49f175528116a0041dbd0f9d594d237a0f5e596510fa6049a00",
+      "assets/garden-memory.webp": "b67c69ee2df4e6cec63c2867d707bc088621eafb942bfcfe82562bc45413f374"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/firefly-garden-memory",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#board",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "board",
+        "class": "memory"
+      }
+    },
+    {
+      "selector": "#hide",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "hide"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#board",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "board",
+        "class": "memory"
+      }
+    },
+    {
+      "selector": "#result",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "result",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Fixed eight word cards, second distinct reveal increments attempts; matched pair remains visible disabled, mismatch locks all until Close mismatch. Hide disabled for a single reveal; Restart clears attempts/open/matched and retains deck. Pure memory game."
+}
