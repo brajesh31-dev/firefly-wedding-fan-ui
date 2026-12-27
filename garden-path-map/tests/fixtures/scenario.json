@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "component": "garden-path-map",
+  "scenario": "Native endpoints and closed-pond flag recompute shortest route on fixed invented undirected weighted graph; drawing highlights path and mock distance text. Closing pond removes adjacent edges; source=destination remains a zero-distance route even isolated. Unreachable distinct destination displays No route. This is a tiny fictional graph puzzle only, not actual route planning/navigation.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#route",
+      "expected": "Gate → Pond → Garden · 5 units"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#closed",
+        "value": "Space"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#route",
+          "expected": "Gate → Tea → Bridge → Garden · 8 units"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#to",
+        "value": "Pond"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#route",
+          "expected": "No route"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#closed",
+        "value": "Space"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#route",
+          "expected": "Gate → Pond · 2 units"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
