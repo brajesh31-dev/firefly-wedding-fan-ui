@@ -1,0 +1,32 @@
+
+name: Reproducible control bug
+description: Report incorrect native behavior or gallery interaction.
+title: "[Bug]: "
+body:
+  - type: input
+    id: chapter
+    attributes:
+      label: Chapter and source revision
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal fictional reproduction
+      description: Native input sequence, browser and viewport, no actual correspondence or guest records.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected versus observed state
+      description: Actual text, DOM or local export outcome; sanitized logs.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Safety
+      options:
+        - label: No credentials, private records, protected artwork, deception or harmful guidance.
+          required: true
