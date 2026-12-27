@@ -1,0 +1,45 @@
+{
+  "component": "paper-logic-grid",
+  "baseline": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "package": "@brajesh31-dev/firefly-paper-logic-grid",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "clear": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "matrix": {
+      "tag": "div",
+      "attributes": {
+        "class": "matrix"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "undo": "click: restore prior matrix",
+    "clear": "click: push snapshot then unknown all"
+  },
+  "runtime": "paper-logic-grid.js",
+  "illustration": "assets/paper-logic-grid.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
