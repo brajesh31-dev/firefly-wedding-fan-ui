@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "component": "letter-replies",
+  "scenario": "Source-specific Letter Replies native DOM transitions",
+  "initial": [
+    {
+      "kind": "count",
+      "selector": "#thread .bubble",
+      "expected": 1
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": false
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#text",
+        "value": "Paper note."
+      },
+      "expect": [
+        {
+          "kind": "count",
+          "selector": "#thread .bubble",
+          "expected": 1
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "count",
+          "selector": "#thread .bubble",
+          "expected": 2
+        },
+        {
+          "kind": "attribute",
+          "selector": "#thread .bubble:last-child",
+          "name": "data-side",
+          "expected": "1"
+        },
+        {
+          "kind": "text",
+          "selector": "#thread .bubble:last-child p",
+          "expected": "Paper note."
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "count",
+          "selector": "#thread .bubble",
+          "expected": 1
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "count",
+          "selector": "#thread .bubble",
+          "expected": 0
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}
