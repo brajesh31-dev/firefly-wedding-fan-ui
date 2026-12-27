@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "component": "event-timeline",
+  "baselineCommit": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "source": {
+    "entry": "index.html",
+    "script": "event-timeline.js",
+    "style": "event-timeline.css",
+    "art": "assets/event-timeline.webp",
+    "sha256": {
+      "index.html": "e9eaa749df41e2d6337453e5edc80d2bee9d630824db03d4f33efb35c943436b",
+      "event-timeline.js": "f11dfd2aae4f7487ee5d9956248e0651495b56bc795d61a1baae90a879df7678",
+      "event-timeline.css": "35bc302b51b85dd48c35691cd2e1908e766407f719fb75d6bb04d08db3e7e72e",
+      "assets/event-timeline.webp": "09e1c2a0b1aa572b681c0992f2c607bb1430a23eed0618e665c44f2b62bf0e69"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/firefly-event-timeline",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#name",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "name",
+        "maxlength": "32"
+      }
+    },
+    {
+      "selector": "#start",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "start",
+        "type": "time"
+      }
+    },
+    {
+      "selector": "#duration",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "duration",
+        "type": "range",
+        "min": "15",
+        "max": "120",
+        "step": "15"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#timeline",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "timeline",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#conflicts",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "conflicts",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Two fixed invented sessions. Add trims name, uses start and duration; missing name/time or end beyond midnight rejected, overlap is allowed and each strict overlapping pair listed. Adjacent endpoints do not overlap. Chronological display, Undo pops latest inserted session and cannot remove initial two. Earlier error status may remain after accepted add. No actual calendar, invitation or notification."
+}
