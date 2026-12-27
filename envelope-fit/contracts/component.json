@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "component": "envelope-fit",
+  "baselineCommit": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "source": {
+    "entry": "index.html",
+    "script": "envelope-fit.js",
+    "style": "envelope-fit.css",
+    "art": "assets/envelope-fit.webp",
+    "sha256": {
+      "index.html": "6a6eccfd84825992860c0d50893866016e17097c6e167d80e6214d3c2ec6094f",
+      "envelope-fit.js": "2b40d73fdd2ba74077c6ddd0a5bb74105d7bb78225280e175341f46daf26a00c",
+      "envelope-fit.css": "78c7fb73db07f290138597bfea4958a8bdef38a983fe7fde268c523c42db0c0d",
+      "assets/envelope-fit.webp": "05fa7d3c3a52e63c5f9e719e8f626b8dc8bf473140a292ef551c2fa3f4fd47c6"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/firefly-envelope-fit",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#ew",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "ew",
+        "type": "range",
+        "min": "80",
+        "max": "220",
+        "step": "5"
+      }
+    },
+    {
+      "selector": "#eh",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "eh",
+        "type": "range",
+        "min": "60",
+        "max": "180",
+        "step": "5"
+      }
+    },
+    {
+      "selector": "#lw",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "lw",
+        "type": "range",
+        "min": "60",
+        "max": "220",
+        "step": "5"
+      }
+    },
+    {
+      "selector": "#lh",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "lh",
+        "type": "range",
+        "min": "50",
+        "max": "180",
+        "step": "5"
+      }
+    },
+    {
+      "selector": "#rotate",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "rotate",
+        "type": "checkbox",
+        "checked": null
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#outer",
+      "domType": "SVGRectElement",
+      "markupAttributes": {
+        "id": "outer",
+        "fill": "#eed4c3",
+        "stroke": "#a46c71",
+        "stroke-width": "3"
+      }
+    },
+    {
+      "selector": "#inner",
+      "domType": "SVGRectElement",
+      "markupAttributes": {
+        "id": "inner",
+        "fill": "#fff7e5",
+        "stroke": "#555b77",
+        "stroke-width": "3",
+        "stroke-dasharray": "5 5"
+      }
+    },
+    {
+      "selector": "#fit",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "fit",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four invented dimension sliders and Rotate checkbox swap letter width/height only. Centered SVG rectangles share scale from maximum dimensions; Fits when both letter axes <= envelope axes. Equality fits. This is abstract rectangular geometry, not real postal/product manufacture guidance."
+}
