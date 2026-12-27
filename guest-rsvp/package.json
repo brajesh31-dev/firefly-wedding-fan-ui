@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/firefly-guest-rsvp",
   "version": "0.1.0",
+  "private": true,
   "description": "Cycle fictional guest replies between awaiting, attending and declined, calculate attendance counts and export the actual record.",
   "license": "MIT",
   "files": [
