@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/firefly-thread-spools",
   "version": "0.1.0",
+  "private": true,
   "description": "Allocate lengths of fictional embroidery thread across three decorative colors, prevent using more than the modeled stock, and undo.",
   "license": "MIT",
   "files": [
