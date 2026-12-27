@@ -1,0 +1,83 @@
+{
+  "component": "ribbon-palette",
+  "baseline": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "package": "@brajesh31-dev/firefly-ribbon-palette",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "hue": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "359",
+        "value": "340"
+      }
+    },
+    "sat": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "100",
+        "value": "45"
+      }
+    },
+    "light": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "20",
+        "max": "80",
+        "value": "60"
+      }
+    },
+    "swap": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "save": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "base": {
+      "tag": "div",
+      "attributes": {}
+    },
+    "other": {
+      "tag": "div",
+      "attributes": {}
+    },
+    "values": {
+      "tag": "p",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "hue": "input: choose base hue",
+    "sat": "input: choose shared saturation",
+    "light": "input: choose shared lightness",
+    "swap": "click: complement hue",
+    "save": "click: local JSON snapshot"
+  },
+  "runtime": "ribbon-palette.js",
+  "illustration": "assets/ribbon-palette.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
