@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/firefly-venue-seating",
   "version": "0.1.0",
+  "private": true,
   "description": "Assign fictional guests to two tables with individual seat capacities, prevent duplicates, move guests and undo the latest assignment.",
   "license": "MIT",
   "files": [
