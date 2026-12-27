@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "component": "guest-rsvp",
+  "scenario": "Three fixed fictional named franchise records in JS, cyclic Awaiting→Attending→Declined→Awaiting on row button. Add trims and rejects case-insensitive duplicates, default Awaiting, input retained. Export guest-replies.json maps name/reply strings. No actual contact, invitation, attendance or personal records. Held source-only.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "3 GUESTS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#name",
+        "value": "Sample guest"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 GUESTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 GUESTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Sample guest · Awaiting"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#tally",
+          "expected": "2 Awaiting · 2 Attending · 0 Declined"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Sample guest · Attending"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#tally",
+          "expected": "2 Awaiting · 1 Attending · 1 Declined"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
