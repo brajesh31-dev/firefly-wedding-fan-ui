@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "firefly-pattern",
+  "scenario": "Count 4–24, spread and color rebuild deterministic abstract circular dots. Pause toggles field dataset and button label, not count; changing visual values while paused redraws dots and preserves pause flag. CSS animation timing restarts on recreated elements. Not living insects, environmental model or generated sound.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "12 DECORATIVE LIGHTS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "18"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "18 DECORATIVE LIGHTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#pause"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#pause",
+          "expected": "Resume glow"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#color",
+        "value": "#df9bb4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "18 DECORATIVE LIGHTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#pause"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#pause",
+          "expected": "Pause glow"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
