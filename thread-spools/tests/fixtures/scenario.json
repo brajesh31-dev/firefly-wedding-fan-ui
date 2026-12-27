@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "component": "thread-spools",
+  "scenario": "Source-specific Thread Spools native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#total",
+      "expected": "0 reserved units"
+    },
+    {
+      "kind": "text",
+      "selector": "#spools .card:first-child h3",
+      "expected": "Rose \u00b7 12 left"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#use"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "3 reserved units"
+        },
+        {
+          "kind": "text",
+          "selector": "#spools .card:first-child h3",
+          "expected": "Rose \u00b7 9 left"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#length",
+        "value": "8"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "3 reserved units"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#use"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "11 reserved units"
+        },
+        {
+          "kind": "text",
+          "selector": "#spools .card:first-child h3",
+          "expected": "Rose \u00b7 1 left"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#use"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "11 reserved units"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Length exceeds remaining thread."
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "3 reserved units"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#color",
+        "value": "Gold"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "3 reserved units"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#length",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "3 reserved units"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#use"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "5 reserved units"
+        }
+      ]
+    }
+  ]
+}
