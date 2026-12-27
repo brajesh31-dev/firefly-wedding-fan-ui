@@ -1,0 +1,28 @@
+
+name: Code-only distribution problem
+description: Report exact local archive or installed code failure.
+title: "[Distribution]: "
+body:
+  - type: input
+    id: identity
+    attributes:
+      label: Scope, package name, version, SHA and digest
+      description: Identify local verified archive or actual registry artifact and edition.
+    validations:
+      required: true
+  - type: textarea
+    id: installed
+    attributes:
+      label: Reproduction with installed paths
+      description: Individual or umbrella form, JS/CSS actual response path and bytes, synthetic host markup, observed native state.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Reporting scope
+      options:
+        - label: No actual correspondence, attendees, identities, credentials or protected material.
+          required: true
+        - label: Offline archive readiness distinguished from real registry availability.
+          required: true
