@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "component": "moon-reflection",
+  "scenario": "Source-specific Moon Reflection native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#coords",
+      "expected": "Moon (180, 65) \u00b7 reflected (180, 175)"
+    },
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "MIRROR LINE 120"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#x",
+        "value": "200"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#coords",
+          "expected": "Moon (200, 65) \u00b7 reflected (200, 175)"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#y",
+        "value": "40"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#coords",
+          "expected": "Moon (200, 80) \u00b7 reflected (200, 160)"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#radius",
+        "value": "20"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#moon",
+          "name": "r",
+          "expected": "20"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#reflection",
+          "name": "ry",
+          "expected": "11"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#coords",
+          "expected": "Moon (180, 65) \u00b7 reflected (180, 175)"
+        }
+      ]
+    }
+  ]
+}
