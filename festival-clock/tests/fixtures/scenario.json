@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "component": "festival-clock",
+  "scenario": "Native time and offset -180..180 minutes determine mock time modulo one day; textual previous/same/next day and decorative hands update. Blank time returns without redraw, so previous readout stays visible. Restore sets 23:45 and +30. Not current local time, timezone system or real scheduling prediction.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#readout",
+      "expected": "00:15 · next day"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#time",
+        "value": "00:30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#readout",
+          "expected": "01:00 · same day"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#offset",
+        "value": "-60"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#readout",
+          "expected": "23:30 · previous day"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#readout",
+          "expected": "00:15 · next day"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
