@@ -1,0 +1,74 @@
+{
+  "component": "venue-estimate",
+  "baseline": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "package": "@brajesh31-dev/firefly-venue-estimate",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "hours": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "1",
+        "max": "6",
+        "value": "3"
+      }
+    },
+    "tables": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "1",
+        "max": "5",
+        "value": "2"
+      }
+    },
+    "lantern": {
+      "tag": "input",
+      "attributes": {
+        "type": "checkbox",
+        "checked": null
+      }
+    },
+    "save": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "receipt": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "total": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "hours": "input: choose toy hours",
+    "tables": "input: choose toy table count",
+    "lantern": "input: fixed decoration points toggle",
+    "save": "click: local JSON snapshot"
+  },
+  "runtime": "venue-estimate.js",
+  "illustration": "assets/venue-estimate.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
