@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/firefly-pressed-flower",
   "version": "0.1.0",
+  "private": true,
   "description": "Compose a decorative flower on paper using radial petal count, color and tilt, then export the exact vector art.",
   "license": "MIT",
   "files": [
