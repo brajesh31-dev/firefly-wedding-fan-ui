@@ -1,0 +1,58 @@
+{
+  "component": "letter-replies",
+  "baseline": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "package": "@brajesh31-dev/firefly-letter-replies",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "text": {
+      "tag": "textarea",
+      "attributes": {
+        "rows": "3",
+        "maxlength": "120"
+      }
+    },
+    "add": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "save": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "thread": {
+      "tag": "div",
+      "attributes": {
+        "class": "thread"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "text": "read trimmed fictional reply on Add",
+    "add": "click: append nonempty local string",
+    "undo": "click: remove latest local row",
+    "save": "click: local JSON snapshot"
+  },
+  "runtime": "letter-replies.js",
+  "illustration": "assets/letter-replies.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
