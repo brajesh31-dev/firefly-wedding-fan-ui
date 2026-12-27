@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "component": "firefly-pattern",
+  "baselineCommit": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "source": {
+    "entry": "index.html",
+    "script": "firefly-pattern.js",
+    "style": "firefly-pattern.css",
+    "art": "assets/firefly-pattern.webp",
+    "sha256": {
+      "index.html": "7154af8211693268030ca86f4abaf8cdd02f91171d811df48b5c42a8eb31648b",
+      "firefly-pattern.js": "ed21ae886e667d42371be4ce4a7b4e0684b3ed772b31a7a8ca5f575959040e7f",
+      "firefly-pattern.css": "56a6bf65339945abdc444a49a67c00477622e1e084749e3d0eaf822398de1d06",
+      "assets/firefly-pattern.webp": "db2cd5e5cefeb252e053ce9dd29b7b8b1903ad56f3e24ff3ba38f20db0cf4a7d"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/firefly-firefly-pattern",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#count",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "count",
+        "type": "range",
+        "min": "4",
+        "max": "24"
+      }
+    },
+    {
+      "selector": "#spread",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "spread",
+        "type": "range",
+        "min": "30",
+        "max": "115"
+      }
+    },
+    {
+      "selector": "#color",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "color"
+      }
+    },
+    {
+      "selector": "#pause",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "pause"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#dots",
+      "domType": "SVGGElement",
+      "markupAttributes": {
+        "id": "dots"
+      }
+    },
+    {
+      "selector": "#field",
+      "domType": "SVGSVGElement",
+      "markupAttributes": {
+        "id": "field",
+        "viewbox": "0 0 320 240"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Count 4–24, spread and color rebuild deterministic abstract circular dots. Pause toggles field dataset and button label, not count; changing visual values while paused redraws dots and preserves pause flag. CSS animation timing restarts on recreated elements. Not living insects, environmental model or generated sound."
+}
