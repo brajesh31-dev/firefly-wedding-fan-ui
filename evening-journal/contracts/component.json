@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "component": "evening-journal",
+  "baselineCommit": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "source": {
+    "entry": "index.html",
+    "script": "evening-journal.js",
+    "style": "evening-journal.css",
+    "art": "assets/evening-journal.webp",
+    "sha256": {
+      "index.html": "25b3e8e97221a34f4c1eadba5c59c7b212da3f305c66d72f6067f692ebeddebc",
+      "evening-journal.js": "25c2ae3cc3e698006d2fc936284544fa66c18e5526713a1ed38859bdf8fa1813",
+      "evening-journal.css": "af036fa036f288c1694a2ab55f380883d36541f56ba5c8265fa7c95f9931ddc1",
+      "assets/evening-journal.webp": "cca35b43d8fff61112c4c37a438ab5c2272e33f6c5fd2f4fa9b6ec3ee80113cd"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/firefly-evening-journal",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#date",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "date",
+        "type": "date"
+      }
+    },
+    {
+      "selector": "#title",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "title",
+        "maxlength": "35"
+      }
+    },
+    {
+      "selector": "#body",
+      "domType": "HTMLTextAreaElement",
+      "markupAttributes": {
+        "id": "body",
+        "rows": "3",
+        "maxlength": "200"
+      }
+    },
+    {
+      "selector": "#save",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "save"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    },
+    {
+      "selector": "#export",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "export"
+      }
+    },
+    {
+      "selector": "#notes",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "notes",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#notes",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "notes",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Add requires date and trimmed title/body, IDs monotonic. Sort visible rows by date then ID. Edit loads fields, Save modifies same record and returns Add mode; deletion pushes record to history and cancels edit if same record. Undo restores most recent deleted record only, not additions/edits. Export evening-journal.json sorted array; empty export allowed. Earlier validation status can persist. Fictional notes only."
+}
