@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/firefly-envelope-fit",
   "version": "0.1.0",
+  "private": true,
   "description": "Compare a fictional unfolded letter\u2019s width and height with a paper envelope\u2019s interior and determine whether it fits, including optional 90\u00b0 rotation.",
   "license": "MIT",
   "files": [
