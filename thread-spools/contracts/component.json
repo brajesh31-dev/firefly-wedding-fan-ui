@@ -1,0 +1,80 @@
+{
+  "component": "thread-spools",
+  "baseline": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "package": "@brajesh31-dev/firefly-thread-spools",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "color": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Rose",
+          "label": "Rose"
+        },
+        {
+          "value": "Gold",
+          "label": "Gold"
+        },
+        {
+          "value": "Indigo",
+          "label": "Indigo"
+        }
+      ]
+    },
+    "length": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "1",
+        "max": "8",
+        "value": "3"
+      }
+    },
+    "use": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "spools": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "total": {
+      "tag": "p",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "color": "read selected spool on Reserve",
+    "length": "read toy reserve count",
+    "use": "click: reserve if within remaining",
+    "undo": "click: pop prior used snapshot"
+  },
+  "runtime": "thread-spools.js",
+  "illustration": "assets/thread-spools.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
