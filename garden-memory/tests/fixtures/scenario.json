@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "component": "garden-memory",
+  "scenario": "Fixed eight word cards, second distinct reveal increments attempts; matched pair remains visible disabled, mismatch locks all until Close mismatch. Hide disabled for a single reveal; Restart clears attempts/open/matched and retains deck. Pure memory game.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#result",
+      "expected": "0/4 pairs · 0 attempts"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Card 1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "0/4 pairs · 0 attempts"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Card 4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "1/4 pairs · 1 attempts"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "0/4 pairs · 0 attempts"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
