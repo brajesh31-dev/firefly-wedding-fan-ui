@@ -1,0 +1,87 @@
+{
+  "component": "path-tile-reflection",
+  "baseline": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "package": "@brajesh31-dev/firefly-path-tile-reflection",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "color": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "1",
+          "label": "Rose"
+        },
+        {
+          "value": "2",
+          "label": "Indigo"
+        },
+        {
+          "value": "3",
+          "label": "Gold"
+        },
+        {
+          "value": "0",
+          "label": "Cream"
+        }
+      ]
+    },
+    "mirror": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Horizontal",
+          "label": "Horizontal"
+        },
+        {
+          "value": "Vertical",
+          "label": "Vertical"
+        },
+        {
+          "value": "None",
+          "label": "None"
+        }
+      ]
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "clear": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "tiles": {
+      "tag": "div",
+      "attributes": {
+        "class": "tiles"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "color": "read selected palette value on tile click",
+    "mirror": "read selected reflection mode on click",
+    "undo": "click: restore array snapshot",
+    "clear": "click: save snapshot then clear"
+  },
+  "runtime": "path-tile-reflection.js",
+  "illustration": "assets/path-tile-reflection.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
