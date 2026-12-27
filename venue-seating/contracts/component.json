@@ -1,0 +1,87 @@
+{
+  "component": "venue-seating",
+  "baseline": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "package": "@brajesh31-dev/firefly-venue-seating",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "guest": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Satoko",
+          "label": "Satoko"
+        },
+        {
+          "value": "Shinpei",
+          "label": "Shinpei"
+        },
+        {
+          "value": "Hana",
+          "label": "Hana"
+        },
+        {
+          "value": "Ren",
+          "label": "Ren"
+        },
+        {
+          "value": "Yui",
+          "label": "Yui"
+        }
+      ]
+    },
+    "table": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Garden",
+          "label": "Garden"
+        },
+        {
+          "value": "Lantern",
+          "label": "Lantern"
+        }
+      ]
+    },
+    "assign": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "tables": {
+      "tag": "div",
+      "attributes": {
+        "class": "tables"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "guest": "read existing source preset on Assign",
+    "table": "read fictional table group",
+    "assign": "click: transfer if available",
+    "undo": "click: restore prior seats"
+  },
+  "runtime": "venue-seating.js",
+  "illustration": "assets/venue-seating.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
