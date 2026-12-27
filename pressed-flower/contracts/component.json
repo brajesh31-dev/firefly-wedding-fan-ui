@@ -1,0 +1,85 @@
+{
+  "component": "pressed-flower",
+  "baseline": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "package": "@brajesh31-dev/firefly-pressed-flower",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "count": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "4",
+        "max": "12",
+        "value": "6"
+      }
+    },
+    "angle": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "45",
+        "step": "5",
+        "value": "0"
+      }
+    },
+    "color": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "#cc91aa",
+          "label": "Rose"
+        },
+        {
+          "value": "#aaa5c7",
+          "label": "Lilac"
+        },
+        {
+          "value": "#f0cf97",
+          "label": "Gold"
+        }
+      ]
+    },
+    "save": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "flower": {
+      "tag": "svg",
+      "attributes": {
+        "xmlns": "http://www.w3.org/2000/svg",
+        "viewbox": "0 0 280 260"
+      }
+    },
+    "petals": {
+      "tag": "g",
+      "attributes": {}
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "count": "input: choose abstract petal count",
+    "angle": "input: choose rotation offset",
+    "color": "input: choose palette",
+    "save": "click: existing SVG download"
+  },
+  "runtime": "pressed-flower.js",
+  "illustration": "assets/pressed-flower.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
