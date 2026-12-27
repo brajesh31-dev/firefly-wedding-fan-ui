@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "component": "ribbon-palette",
+  "scenario": "Source-specific Ribbon Palette native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#values",
+      "expected": "340\u00b0 / 160\u00b0 \u00b7 45% saturation \u00b7 60% lightness"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#swap"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#values",
+          "expected": "160\u00b0 / 340\u00b0 \u00b7 45% saturation \u00b7 60% lightness"
+        },
+        {
+          "kind": "value",
+          "selector": "#hue",
+          "expected": "160"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#sat",
+        "value": "70"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#values",
+          "expected": "160\u00b0 / 340\u00b0 \u00b7 70% saturation \u00b7 60% lightness"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#light",
+        "value": "50"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#values",
+          "expected": "160\u00b0 / 340\u00b0 \u00b7 70% saturation \u00b7 50% lightness"
+        }
+      ]
+    }
+  ]
+}
