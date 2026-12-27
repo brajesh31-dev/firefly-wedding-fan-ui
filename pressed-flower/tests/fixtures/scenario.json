@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "component": "pressed-flower",
+  "scenario": "Source-specific Pressed Flower native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "6 PETALS \u00b7 0\u00b0"
+    },
+    {
+      "kind": "count",
+      "selector": "#petals ellipse",
+      "expected": 6
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "8"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 PETALS \u00b7 0\u00b0"
+        },
+        {
+          "kind": "count",
+          "selector": "#petals ellipse",
+          "expected": 8
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#angle",
+        "value": "15"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 PETALS \u00b7 15\u00b0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#color",
+        "value": "#aaa5c7"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#petals ellipse:first-child",
+          "name": "fill",
+          "expected": "#aaa5c7"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 PETALS \u00b7 15\u00b0"
+        },
+        {
+          "kind": "count",
+          "selector": "#petals ellipse",
+          "expected": 4
+        }
+      ]
+    }
+  ]
+}
