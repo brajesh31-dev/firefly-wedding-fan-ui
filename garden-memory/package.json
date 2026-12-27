@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/firefly-garden-memory",
   "version": "0.1.0",
+  "private": true,
   "description": "Reveal pairs of decorative paper garden symbols, count attempts, keep confirmed matches and restart the fixed sample board.",
   "license": "MIT",
   "files": [
