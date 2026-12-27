@@ -1,0 +1,97 @@
+{
+  "component": "paper-seal",
+  "baseline": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "package": "@brajesh31-dev/firefly-paper-seal",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "name": {
+      "tag": "input",
+      "attributes": {
+        "value": "SK",
+        "maxlength": "4"
+      }
+    },
+    "shape": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Flower",
+          "label": "Flower"
+        },
+        {
+          "value": "Diamond",
+          "label": "Diamond"
+        },
+        {
+          "value": "Circles",
+          "label": "Circles"
+        }
+      ]
+    },
+    "ink": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "#9a5668",
+          "label": "Dusty rose"
+        },
+        {
+          "value": "#494b73",
+          "label": "Indigo"
+        }
+      ]
+    },
+    "save": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "seal": {
+      "tag": "svg",
+      "attributes": {
+        "xmlns": "http://www.w3.org/2000/svg",
+        "viewbox": "0 0 280 260"
+      }
+    },
+    "motif": {
+      "tag": "g",
+      "attributes": {}
+    },
+    "initial": {
+      "tag": "text",
+      "attributes": {
+        "x": "140",
+        "y": "210",
+        "text-anchor": "middle",
+        "font-family": "Georgia",
+        "font-size": "28"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "name": "input: update uppercased initials",
+    "shape": "input: select decorative motif",
+    "ink": "input: select approved palette option",
+    "save": "click: local SVG request"
+  },
+  "runtime": "paper-seal.js",
+  "illustration": "assets/paper-seal.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
