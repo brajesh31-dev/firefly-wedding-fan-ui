@@ -1,0 +1,1440 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "repo": "brajesh31-dev/firefly-wedding-fan-ui",
+  "version": "0.1.0",
+  "licenseSha256": "544bcbf65879629fbf90db7f98eea0d5223f1e4c6dca71b75b1289a1b3ff3b21",
+  "umbrellaBaseName": "firefly-wedding-fan-ui",
+  "currentControls": 25,
+  "held": [
+    {
+      "slug": "guest-rsvp",
+      "reasons": [
+        "JS hardcodes named franchise characters. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "guest-rsvp/guest-rsvp.js": "f46b65bc63a7c735f458dcf3d73b4f0efa6891d28013091b8dab2778cb83ce34",
+        "guest-rsvp/guest-rsvp.css": "126f9d72546698f56f7c1dcf0e7578a3ff1d2318f29408810403a43b1c97f9de"
+      }
+    },
+    {
+      "slug": "letter-replies",
+      "reasons": [
+        "JS hardcodes named franchise characters. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "letter-replies/letter-replies.js": "314322354d417ce8d8315ca83981fc664414de74eeb38531ab0f8f316cea2c4c",
+        "letter-replies/letter-replies.css": "a7086167dc5c489aa320e37c0f6225ee70ebcacdc6961ecb6b149df8329891f8"
+      }
+    },
+    {
+      "slug": "venue-seating",
+      "reasons": [
+        "JS hardcodes named franchise characters. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "venue-seating/venue-seating.js": "47578e4be66ceb6187f6cfe6527bf625c1703d935ece10820a6d7c32283a5a17",
+        "venue-seating/venue-seating.css": "d312fd2a953258088c5f07e95d9b7d9d94de0c5e48f9ebc0b93f085783a07012"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "correspondence-tray",
+      "baseName": "firefly-correspondence-tray",
+      "description": "File sample sealed correspondence into three trays, preserve the total letter count, and undo the latest filing.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "trays",
+          "element": "div"
+        },
+        {
+          "id": "letter",
+          "element": "select",
+          "options": [
+            {
+              "value": "Garden note"
+            },
+            {
+              "value": "Festival card"
+            },
+            {
+              "value": "Library reply"
+            },
+            {
+              "value": "Flower letter"
+            }
+          ]
+        },
+        {
+          "id": "folder",
+          "element": "select",
+          "options": [
+            {
+              "value": "Inbox"
+            },
+            {
+              "value": "Drafts"
+            },
+            {
+              "value": "Filed"
+            }
+          ]
+        },
+        {
+          "id": "file",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "correspondence-tray/correspondence-tray.js": "7528b45289f72f09d700d7ff98fd2bb97e773e29285afe30208df58ca7fa1f44",
+        "correspondence-tray/correspondence-tray.css": "9e143a94b417d740d19d0ca1037a0685d7cecac6c4e337f4dc6cb0312363e88f"
+      }
+    },
+    {
+      "slug": "envelope-fit",
+      "baseName": "firefly-envelope-fit",
+      "description": "Compare a fictional unfolded letter’s width and height with a paper envelope’s interior and determine whether it fits, including optional 90° rotation.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "model",
+          "element": "svg",
+          "viewbox": "0 0 320 240"
+        },
+        {
+          "id": "outer",
+          "element": "rect",
+          "fill": "#eed4c3",
+          "stroke": "#a46c71"
+        },
+        {
+          "id": "inner",
+          "element": "rect",
+          "fill": "#fff7e5",
+          "stroke": "#555b77"
+        },
+        {
+          "id": "fit",
+          "element": "p"
+        },
+        {
+          "id": "ew",
+          "element": "input",
+          "type": "range",
+          "value": "150",
+          "min": "80",
+          "max": "220",
+          "step": "5"
+        },
+        {
+          "id": "eh",
+          "element": "input",
+          "type": "range",
+          "value": "100",
+          "min": "60",
+          "max": "180",
+          "step": "5"
+        },
+        {
+          "id": "lw",
+          "element": "input",
+          "type": "range",
+          "value": "90",
+          "min": "60",
+          "max": "220",
+          "step": "5"
+        },
+        {
+          "id": "lh",
+          "element": "input",
+          "type": "range",
+          "value": "140",
+          "min": "50",
+          "max": "180",
+          "step": "5"
+        },
+        {
+          "id": "rotate",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "envelope-fit/envelope-fit.js": "2b40d73fdd2ba74077c6ddd0a5bb74105d7bb78225280e175341f46daf26a00c",
+        "envelope-fit/envelope-fit.css": "78c7fb73db07f290138597bfea4958a8bdef38a983fe7fde268c523c42db0c0d"
+      }
+    },
+    {
+      "slug": "evening-journal",
+      "baseName": "firefly-evening-journal",
+      "description": "Create fictional garden journal entries with date, title and text; sort by date, edit, delete, restore and export current notes.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "notes",
+          "element": "div"
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-23"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Garden lanterns",
+          "maxlength": "35"
+        },
+        {
+          "id": "body",
+          "element": "textarea",
+          "rows": "3",
+          "maxlength": "200",
+          "value": "The evening was peaceful."
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "evening-journal/evening-journal.js": "25c2ae3cc3e698006d2fc936284544fa66c18e5526713a1ed38859bdf8fa1813",
+        "evening-journal/evening-journal.css": "af036fa036f288c1694a2ab55f380883d36541f56ba5c8265fa7c95f9931ddc1"
+      }
+    },
+    {
+      "slug": "event-timeline",
+      "baseName": "firefly-event-timeline",
+      "description": "Arrange fictional festival events by inserting precise start and duration, detect overlapping intervals and undo the latest inserted event.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "timeline",
+          "element": "div"
+        },
+        {
+          "id": "conflicts",
+          "element": "p"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Paper exhibition",
+          "maxlength": "32"
+        },
+        {
+          "id": "start",
+          "element": "input",
+          "type": "time",
+          "value": "18:15"
+        },
+        {
+          "id": "duration",
+          "element": "input",
+          "type": "range",
+          "value": "45",
+          "min": "15",
+          "max": "120",
+          "step": "15"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "event-timeline/event-timeline.js": "f11dfd2aae4f7487ee5d9956248e0651495b56bc795d61a1baae90a879df7678",
+        "event-timeline/event-timeline.css": "35bc302b51b85dd48c35691cd2e1908e766407f719fb75d6bb04d08db3e7e72e"
+      }
+    },
+    {
+      "slug": "festival-clock",
+      "baseName": "firefly-festival-clock",
+      "description": "Shift a simulated fictional lantern festival clock by a chosen minute offset and calculate midnight rollover.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "ticks",
+          "element": "g"
+        },
+        {
+          "id": "hour",
+          "element": "line",
+          "stroke": "#f1dba1"
+        },
+        {
+          "id": "minute",
+          "element": "line",
+          "stroke": "#d3a0b3"
+        },
+        {
+          "id": "readout",
+          "element": "p"
+        },
+        {
+          "id": "time",
+          "element": "input",
+          "type": "time",
+          "value": "23:45"
+        },
+        {
+          "id": "offset",
+          "element": "input",
+          "type": "range",
+          "value": "30",
+          "min": "-180",
+          "max": "180",
+          "step": "15"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "festival-clock/festival-clock.js": "9d9b793c472d750f50e601f7d2f1a89587b9facae6380a58de81d8882a65f332",
+        "festival-clock/festival-clock.css": "5092c74f7cb0ca1dbec92d93e5cde4edbf0047a048b04d2d9e6987df124e1946"
+      }
+    },
+    {
+      "slug": "firefly-pattern",
+      "baseName": "firefly-firefly-pattern",
+      "description": "Arrange a decorative field of glowing firefly dots by count, hue and spread; pause or resume purely visual animation, respecting reduced motion.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "field",
+          "element": "svg",
+          "viewbox": "0 0 320 240"
+        },
+        {
+          "id": "dots",
+          "element": "g"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "12",
+          "min": "4",
+          "max": "24"
+        },
+        {
+          "id": "spread",
+          "element": "input",
+          "type": "range",
+          "value": "90",
+          "min": "30",
+          "max": "115"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "#f1d794"
+            },
+            {
+              "value": "#df9bb4"
+            }
+          ]
+        },
+        {
+          "id": "pause",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "firefly-pattern/firefly-pattern.js": "ed21ae886e667d42371be4ce4a7b4e0684b3ed772b31a7a8ca5f575959040e7f",
+        "firefly-pattern/firefly-pattern.css": "56a6bf65339945abdc444a49a67c00477622e1e084749e3d0eaf822398de1d06"
+      }
+    },
+    {
+      "slug": "folded-fan",
+      "baseName": "firefly-folded-fan",
+      "description": "Open a decorative fan with adjustable angle, rib count and paper color; export the exact geometric design.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "fan",
+          "element": "svg",
+          "viewbox": "0 0 320 250"
+        },
+        {
+          "id": "paper",
+          "element": "path",
+          "fill": "#b27985",
+          "stroke": "#665373"
+        },
+        {
+          "id": "ribs",
+          "element": "g"
+        },
+        {
+          "id": "angle",
+          "element": "input",
+          "type": "range",
+          "value": "100",
+          "min": "20",
+          "max": "160",
+          "step": "10"
+        },
+        {
+          "id": "ribs-count",
+          "element": "input",
+          "type": "range",
+          "value": "7",
+          "min": "3",
+          "max": "12"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "#b27985"
+            },
+            {
+              "value": "#616984"
+            },
+            {
+              "value": "#c4a16d"
+            }
+          ]
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "folded-fan/folded-fan.js": "b12028a622f2bee0b3a1ca99c5b460577442ee4f8c726192206cdc29c410f5d5",
+        "folded-fan/folded-fan.css": "948b76d94b6f3f6854975ec5b0bc4c8491ee6929545f1f6abd85110349d3f35d"
+      }
+    },
+    {
+      "slug": "garden-lantern-grid",
+      "baseName": "firefly-garden-lantern-grid",
+      "description": "Arrange decorative model garden lanterns on a 4×3 map while preserving a limited supply; remove lanterns and undo placements.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "garden",
+          "element": "div"
+        },
+        {
+          "id": "stock",
+          "element": "p"
+        },
+        {
+          "id": "kind",
+          "element": "select",
+          "options": [
+            {
+              "value": "gold"
+            },
+            {
+              "value": "rose"
+            },
+            {
+              "value": ""
+            }
+          ]
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "garden-lantern-grid/garden-lantern-grid.js": "2090b0b6b08a11e39e1d6b69d2a3e7a82ed3f009255cc76fb67dadf6a2804d8c",
+        "garden-lantern-grid/garden-lantern-grid.css": "7b5dbfd4fb50081eb3cf2fb4143b4b3acca590fcaa63e1bc6cad674eb80bcde6"
+      }
+    },
+    {
+      "slug": "garden-memory",
+      "baseName": "firefly-garden-memory",
+      "description": "Reveal pairs of decorative paper garden symbols, count attempts, keep confirmed matches and restart the fixed sample board.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "board",
+          "element": "div"
+        },
+        {
+          "id": "result",
+          "element": "p"
+        },
+        {
+          "id": "hide",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "garden-memory/garden-memory.js": "0faf568ef6954a5c6347a3bef165bab8ca4591843940c9a3c35e6e9563950f3a",
+        "garden-memory/garden-memory.css": "1fb206ca0d20d49f175528116a0041dbd0f9d594d237a0f5e596510fa6049a00"
+      }
+    },
+    {
+      "slug": "garden-path-map",
+      "baseName": "firefly-garden-path-map",
+      "description": "Find a modeled shortest route between fictional garden landmarks, close a walkway and inspect the actual alternate route.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "map",
+          "element": "svg",
+          "viewbox": "0 0 320 240"
+        },
+        {
+          "id": "edges",
+          "element": "g"
+        },
+        {
+          "id": "nodes",
+          "element": "g"
+        },
+        {
+          "id": "route",
+          "element": "p"
+        },
+        {
+          "id": "from",
+          "element": "select",
+          "options": [
+            {
+              "value": "Gate"
+            },
+            {
+              "value": "Pond"
+            },
+            {
+              "value": "Tea"
+            },
+            {
+              "value": "Bridge"
+            },
+            {
+              "value": "Garden"
+            }
+          ]
+        },
+        {
+          "id": "to",
+          "element": "select",
+          "options": [
+            {
+              "value": "Garden"
+            },
+            {
+              "value": "Gate"
+            },
+            {
+              "value": "Pond"
+            },
+            {
+              "value": "Tea"
+            },
+            {
+              "value": "Bridge"
+            }
+          ]
+        },
+        {
+          "id": "closed",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "garden-path-map/garden-path-map.js": "95251c20360e9bd2195f97029e1f5deff3e5699284a3a4c9bfb9f7d2792bf6bf",
+        "garden-path-map/garden-path-map.css": "9363109ce2539bfe0e6496455d10d9253fdcd1d39d26cb91f53e777e95aecd60"
+      }
+    },
+    {
+      "slug": "invitation-layout",
+      "baseName": "firefly-invitation-layout",
+      "description": "Compose a fictional garden invitation on a model paper card, change orientation and typography, and export the exact layout parameters.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "card",
+          "element": "article"
+        },
+        {
+          "id": "title",
+          "element": "h2"
+        },
+        {
+          "id": "date",
+          "element": "p"
+        },
+        {
+          "id": "body",
+          "element": "p"
+        },
+        {
+          "id": "heading",
+          "element": "input",
+          "value": "Evening lanterns",
+          "maxlength": "40"
+        },
+        {
+          "id": "day",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-23"
+        },
+        {
+          "id": "message",
+          "element": "textarea",
+          "rows": "2",
+          "maxlength": "120",
+          "value": "Gather at the pavilion."
+        },
+        {
+          "id": "align",
+          "element": "select",
+          "options": [
+            {
+              "value": "center"
+            },
+            {
+              "value": "left"
+            },
+            {
+              "value": "right"
+            }
+          ]
+        },
+        {
+          "id": "orientation",
+          "element": "select",
+          "options": [
+            {
+              "value": "Portrait"
+            },
+            {
+              "value": "Landscape"
+            }
+          ]
+        },
+        {
+          "id": "size",
+          "element": "input",
+          "type": "range",
+          "value": "30",
+          "min": "20",
+          "max": "40"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "invitation-layout/invitation-layout.js": "013570a72c11dddc86400a17dab27b684dd05d0fa927f5e398fda3cf2dd23883",
+        "invitation-layout/invitation-layout.css": "bcf93301859bb1d30b74d3a14afa4854afd8f2b7a4c8e4eb37464fae967ee3d2"
+      }
+    },
+    {
+      "slug": "lantern-motif",
+      "baseName": "firefly-lantern-motif",
+      "description": "Decorate a purely illustrative paper lantern with repeated geometric motifs and color; export the original SVG model, not a real lantern construction guide.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "lantern",
+          "element": "svg",
+          "viewbox": "0 0 300 260"
+        },
+        {
+          "id": "shade",
+          "element": "ellipse",
+          "cx": "150",
+          "cy": "126",
+          "fill": "#f1cd83",
+          "stroke": "#d7a95c"
+        },
+        {
+          "id": "motifs",
+          "element": "g"
+        },
+        {
+          "id": "shape",
+          "element": "select",
+          "options": [
+            {
+              "value": "Diamond"
+            },
+            {
+              "value": "Circle"
+            },
+            {
+              "value": "Star"
+            }
+          ]
+        },
+        {
+          "id": "n",
+          "element": "input",
+          "type": "range",
+          "value": "5",
+          "min": "3",
+          "max": "9"
+        },
+        {
+          "id": "shade-color",
+          "element": "select",
+          "options": [
+            {
+              "value": "#f1cd83"
+            },
+            {
+              "value": "#dfa8af"
+            }
+          ]
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "lantern-motif/lantern-motif.js": "459ea677e43bce77fc4b40c76892c65b97325f32ef947607e7cb4c36ff3162f8",
+        "lantern-motif/lantern-motif.css": "4c0ceca86f449bd36549d61af65b836fa91e2be156b85e3adf24d1be72820ae7"
+      }
+    },
+    {
+      "slug": "letter-composer",
+      "baseName": "firefly-letter-composer",
+      "description": "Compose a fictional stationery letter with live line and word counts, select a paper tone, and download the actual plain text.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "letter",
+          "element": "article"
+        },
+        {
+          "id": "salutation",
+          "element": "small"
+        },
+        {
+          "id": "preview",
+          "element": "p"
+        },
+        {
+          "id": "sign",
+          "element": "p"
+        },
+        {
+          "id": "count",
+          "element": "p"
+        },
+        {
+          "id": "to",
+          "element": "input",
+          "value": "Garden friend",
+          "maxlength": "40"
+        },
+        {
+          "id": "body",
+          "element": "textarea",
+          "rows": "4",
+          "maxlength": "280",
+          "value": "A sample note for the garden display."
+        },
+        {
+          "id": "from",
+          "element": "input",
+          "value": "Sender A",
+          "maxlength": "30"
+        },
+        {
+          "id": "tone",
+          "element": "select",
+          "options": [
+            {
+              "value": "#fff1d0"
+            },
+            {
+              "value": "#f1d9dc"
+            },
+            {
+              "value": "#e0e1ea"
+            }
+          ]
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "letter-composer/letter-composer.js": "cde874f540e0aa3a9fc94066dd2b8d466bf5217a04a7776b6766a579513c78b3",
+        "letter-composer/letter-composer.css": "9fd57de0aaa39e35600c6556447f290a97f8770130a563bb4def0a1345b832ee"
+      }
+    },
+    {
+      "slug": "moon-reflection",
+      "baseName": "firefly-moon-reflection",
+      "description": "Mirror an illustrative moon disk across a purely decorative pond line, adjust its vertical position and calculate the matching reflected coordinate.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "pond",
+          "element": "svg",
+          "viewbox": "0 0 320 240"
+        },
+        {
+          "id": "moon",
+          "element": "circle",
+          "fill": "#ead29b"
+        },
+        {
+          "id": "reflection",
+          "element": "ellipse",
+          "fill": "#d8bda1"
+        },
+        {
+          "id": "coords",
+          "element": "p"
+        },
+        {
+          "id": "x",
+          "element": "input",
+          "type": "range",
+          "value": "180",
+          "min": "45",
+          "max": "275"
+        },
+        {
+          "id": "y",
+          "element": "input",
+          "type": "range",
+          "value": "55",
+          "min": "20",
+          "max": "90"
+        },
+        {
+          "id": "radius",
+          "element": "input",
+          "type": "range",
+          "value": "15",
+          "min": "8",
+          "max": "20"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "moon-reflection/moon-reflection.js": "2c3fb12d024cfbf4131d9a265cfdd0639aa51d34ee12200fefa2afee77b437fc",
+        "moon-reflection/moon-reflection.css": "2298fff62cf4e3dd7b888c2f0d7349a9964cee76119c83cf6e13d70946a88309"
+      }
+    },
+    {
+      "slug": "paper-logic-grid",
+      "baseName": "firefly-paper-logic-grid",
+      "description": "Mark three fictional garden items and locations in a logic grid, cycle unknown/excluded/confirmed, and undo constraint propagation.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "matrix",
+          "element": "div"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-logic-grid/paper-logic-grid.js": "5760fde569da01a567aa9ada3267c75df1d3125990038dd99bc9c3beddd31f6e",
+        "paper-logic-grid/paper-logic-grid.css": "f039be58fe9caf756a61d6be7b9c9b53348574bed130573f7523e65f2a419434"
+      }
+    },
+    {
+      "slug": "paper-seal",
+      "baseName": "firefly-paper-seal",
+      "description": "Create a generic decorative stationery seal using an original geometric motif, initials and ink color, then export a self-contained SVG.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "seal",
+          "element": "svg",
+          "viewbox": "0 0 280 260"
+        },
+        {
+          "id": "motif",
+          "element": "g"
+        },
+        {
+          "id": "initial",
+          "element": "text",
+          "x": "140",
+          "y": "210",
+          "font-size": "28",
+          "text-anchor": "middle"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "CA",
+          "maxlength": "4"
+        },
+        {
+          "id": "shape",
+          "element": "select",
+          "options": [
+            {
+              "value": "Flower"
+            },
+            {
+              "value": "Diamond"
+            },
+            {
+              "value": "Circles"
+            }
+          ]
+        },
+        {
+          "id": "ink",
+          "element": "select",
+          "options": [
+            {
+              "value": "#9a5668"
+            },
+            {
+              "value": "#494b73"
+            }
+          ]
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-seal/paper-seal.js": "e4b0ec1b13c1dd8360439a15bf15315e1ee069a079475f1de83ba6f73acacc1b",
+        "paper-seal/paper-seal.css": "65a6bb098789b35f8d967dcf17c2634c49760be3cd1d7a99b09850d17d91fb74"
+      }
+    },
+    {
+      "slug": "path-tile-reflection",
+      "baseName": "firefly-path-tile-reflection",
+      "description": "Paint a model garden tile mosaic with selectable horizontal or vertical reflection and undo the whole mirrored edit.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tiles",
+          "element": "div"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "id": "mirror",
+          "element": "select",
+          "options": [
+            {
+              "value": "Horizontal"
+            },
+            {
+              "value": "Vertical"
+            },
+            {
+              "value": "None"
+            }
+          ]
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "path-tile-reflection/path-tile-reflection.js": "615afbbe569f6531117aaa4430d112e01b18b6d90dcb0a518baae72ab02628de",
+        "path-tile-reflection/path-tile-reflection.css": "87b47aeaea30be41a43d9c31b30ab8793d1601533dcd30a6d45f62764fb827da"
+      }
+    },
+    {
+      "slug": "pressed-flower",
+      "baseName": "firefly-pressed-flower",
+      "description": "Compose a decorative flower on paper using radial petal count, color and tilt, then export the exact vector art.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "flower",
+          "element": "svg",
+          "viewbox": "0 0 280 260"
+        },
+        {
+          "id": "petals",
+          "element": "g"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "6",
+          "min": "4",
+          "max": "12"
+        },
+        {
+          "id": "angle",
+          "element": "input",
+          "type": "range",
+          "value": "0",
+          "min": "0",
+          "max": "45",
+          "step": "5"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "#cc91aa"
+            },
+            {
+              "value": "#aaa5c7"
+            },
+            {
+              "value": "#f0cf97"
+            }
+          ]
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "pressed-flower/pressed-flower.js": "dc1889fb3ec2f19cd248d383b276c8637843317bb38b30b60d21152fe3ff7360",
+        "pressed-flower/pressed-flower.css": "b2ec6ece7d59f58e495e2b244f33779a959ef29e7f788f9cfa02fc1893cf421d"
+      }
+    },
+    {
+      "slug": "ribbon-palette",
+      "baseName": "firefly-ribbon-palette",
+      "description": "Adjust digital ribbon hue, saturation and lightness, and generate complementary color values as an exportable model palette.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "base",
+          "element": "div"
+        },
+        {
+          "id": "other",
+          "element": "div"
+        },
+        {
+          "id": "values",
+          "element": "p"
+        },
+        {
+          "id": "hue",
+          "element": "input",
+          "type": "range",
+          "value": "340",
+          "min": "0",
+          "max": "359"
+        },
+        {
+          "id": "sat",
+          "element": "input",
+          "type": "range",
+          "value": "45",
+          "min": "0",
+          "max": "100"
+        },
+        {
+          "id": "light",
+          "element": "input",
+          "type": "range",
+          "value": "60",
+          "min": "20",
+          "max": "80"
+        },
+        {
+          "id": "swap",
+          "element": "button"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "ribbon-palette/ribbon-palette.js": "1fbd7d17e88fc6a869e5e0ba78e1856d18bfaaeaf5a037710d2f7d6fea27f454",
+        "ribbon-palette/ribbon-palette.css": "8e228ab234ed7ff7110edbfc3814e2e59b85ff551025adc994485b43518b6ff3"
+      }
+    },
+    {
+      "slug": "table-fabric-contrast",
+      "baseName": "firefly-table-fabric-contrast",
+      "description": "Compare a digital place-card ink and paper color using an exact WCAG contrast ratio and live text specimen.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sample",
+          "element": "div"
+        },
+        {
+          "id": "ratio",
+          "element": "p"
+        },
+        {
+          "id": "paper",
+          "element": "input",
+          "type": "color",
+          "value": "#f0d2d8"
+        },
+        {
+          "id": "ink",
+          "element": "input",
+          "type": "color",
+          "value": "#353854"
+        },
+        {
+          "id": "swap",
+          "element": "button"
+        },
+        {
+          "id": "bw",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "table-fabric-contrast/table-fabric-contrast.js": "77ca568d87b54b21f315519b97025ab63a5a574a96a5675187c1f35d43262bd5",
+        "table-fabric-contrast/table-fabric-contrast.css": "0dec8c7e82ba5f8e241cb741993f29951c4bbc41f7190b1930c9e66a26ef1cb9"
+      }
+    },
+    {
+      "slug": "thread-spools",
+      "baseName": "firefly-thread-spools",
+      "description": "Allocate lengths of fictional embroidery thread across three decorative colors, prevent using more than the modeled stock, and undo.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "spools",
+          "element": "div"
+        },
+        {
+          "id": "total",
+          "element": "p"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "Rose"
+            },
+            {
+              "value": "Gold"
+            },
+            {
+              "value": "Indigo"
+            }
+          ]
+        },
+        {
+          "id": "length",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "1",
+          "max": "8"
+        },
+        {
+          "id": "use",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "thread-spools/thread-spools.js": "e0f38123099be97eaee999d53dd9568b2f900b75fd93b6b4c4cd92c34c92150d",
+        "thread-spools/thread-spools.css": "7cc469e21451603dd782b7a65dc440e723bae56a9a2a537a3bb62a79756f6c6b"
+      }
+    },
+    {
+      "slug": "venue-estimate",
+      "baseName": "firefly-venue-estimate",
+      "description": "Calculate a fictional pavilion reservation estimate from hours, model tables and decorative options, producing an itemized model points receipt.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "receipt",
+          "element": "div"
+        },
+        {
+          "id": "total",
+          "element": "p"
+        },
+        {
+          "id": "hours",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "1",
+          "max": "6"
+        },
+        {
+          "id": "tables",
+          "element": "input",
+          "type": "range",
+          "value": "2",
+          "min": "1",
+          "max": "5"
+        },
+        {
+          "id": "lantern",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "venue-estimate/venue-estimate.js": "6d1454ef1fa4d9390aa20b35c1e047b8fc1f74c5279b9f96e6fd79cbd2d54a9e",
+        "venue-estimate/venue-estimate.css": "fa615bb10489ca08b3b81e9e61203ec27b4b9ca3f854669a58c21dadfa297fc8"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts preserve native elements, IDs and option domains. Letter Composer and Paper Seal use neutral consumer-authored example text/initials only. Included correspondence, maps, estimates and invitations are fictional local previews, not external messages, reservations, actual navigation, purchases or credential/seal authentication. Original JS/CSS stay exact. No HTML, artwork, audio or named franchise data are distributed."
+}
