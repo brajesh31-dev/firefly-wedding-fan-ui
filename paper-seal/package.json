@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/firefly-paper-seal",
   "version": "0.1.0",
+  "private": true,
   "description": "Create a generic decorative stationery seal using an original geometric motif, initials and ink color, then export a self-contained SVG.",
   "license": "MIT",
   "files": [
