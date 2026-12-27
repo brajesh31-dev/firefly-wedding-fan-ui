@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "component": "folded-fan",
+  "baselineCommit": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "source": {
+    "entry": "index.html",
+    "script": "folded-fan.js",
+    "style": "folded-fan.css",
+    "art": "assets/folded-fan.webp",
+    "sha256": {
+      "index.html": "66722204c0d4bc304b2bc7be716824972621434c867e1cdf0ca54af7161da5b5",
+      "folded-fan.js": "b12028a622f2bee0b3a1ca99c5b460577442ee4f8c726192206cdc29c410f5d5",
+      "folded-fan.css": "948b76d94b6f3f6854975ec5b0bc4c8491ee6929545f1f6abd85110349d3f35d",
+      "assets/folded-fan.webp": "d12f0e2d69b79ab94b6be2402f4110d1ff6d2280e363af20dc0872c1e026f214"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/firefly-folded-fan",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#angle",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "angle",
+        "type": "range",
+        "min": "20",
+        "max": "160",
+        "step": "10"
+      }
+    },
+    {
+      "selector": "#ribs-count",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "ribs-count",
+        "type": "range",
+        "min": "3",
+        "max": "12"
+      }
+    },
+    {
+      "selector": "#color",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "color"
+      }
+    },
+    {
+      "selector": "#save",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "save"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#paper",
+      "domType": "SVGPathElement",
+      "markupAttributes": {
+        "id": "paper",
+        "fill": "#b27985",
+        "stroke": "#665373",
+        "stroke-width": "2"
+      }
+    },
+    {
+      "selector": "#ribs",
+      "domType": "SVGGElement",
+      "markupAttributes": {
+        "id": "ribs"
+      }
+    },
+    {
+      "selector": "#fan",
+      "domType": "SVGSVGElement",
+      "markupAttributes": {
+        "id": "fan",
+        "xmlns": "http://www.w3.org/2000/svg",
+        "viewbox": "0 0 320 250"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Angle 20–160, rib count 3–12 and color rebuild a decorative SVG sector and evenly placed lines. Summary reports angle and ribs; Export current fan outerHTML as folded-fan.svg. No physical manufacturing or material guidance."
+}
