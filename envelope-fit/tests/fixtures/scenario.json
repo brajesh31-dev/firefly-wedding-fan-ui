@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "component": "envelope-fit",
+  "scenario": "Four invented dimension sliders and Rotate checkbox swap letter width/height only. Centered SVG rectangles share scale from maximum dimensions; Fits when both letter axes <= envelope axes. Equality fits. This is abstract rectangular geometry, not real postal/product manufacture guidance.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#fit",
+      "expected": "Fits"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#rotate",
+        "value": "Space"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#fit",
+          "expected": "Does not fit"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#eh",
+        "value": "150"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#fit",
+          "expected": "Fits"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#rotate",
+        "value": "Space"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#fit",
+          "expected": "Fits"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
