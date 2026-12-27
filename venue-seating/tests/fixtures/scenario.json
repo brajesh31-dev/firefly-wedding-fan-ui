@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "component": "venue-seating",
+  "scenario": "Source-specific Venue Seating native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "2/5 SEATED"
+    },
+    {
+      "kind": "text",
+      "selector": "#tables .card:first-child h3",
+      "expected": "Garden \u00b7 1/3"
+    },
+    {
+      "kind": "text",
+      "selector": "#tables .card:last-child h3",
+      "expected": "Lantern \u00b7 1/2"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#table",
+        "value": "Lantern"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/5 SEATED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#assign"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#tables .card:first-child h3",
+          "expected": "Garden \u00b7 0/3"
+        },
+        {
+          "kind": "text",
+          "selector": "#tables .card:last-child h3",
+          "expected": "Lantern \u00b7 2/2"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/5 SEATED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#tables .card:first-child h3",
+          "expected": "Garden \u00b7 1/3"
+        },
+        {
+          "kind": "text",
+          "selector": "#tables .card:last-child h3",
+          "expected": "Lantern \u00b7 1/2"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}
