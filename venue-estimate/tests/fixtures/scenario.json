@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "component": "venue-estimate",
+  "scenario": "Source-specific Venue Estimate native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#total",
+      "expected": "28 model points"
+    },
+    {
+      "kind": "count",
+      "selector": "#receipt .row",
+      "expected": 3
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#hours",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "34 model points"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#tables",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "37 model points"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#lantern"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "33 model points"
+        },
+        {
+          "kind": "text",
+          "selector": "#receipt .row:last-child",
+          "expected": "Lantern tokens: 0"
+        }
+      ]
+    }
+  ]
+}
