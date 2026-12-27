@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "component": "invitation-layout",
+  "scenario": "Native heading/date/body/align/orientation/size mirror literal text and CSS values. No validation for empty fields, summary fixed PAPER INVITATION. Export currently rendered values as invitation-layout.json with title/date/body/align/orientation/size. It is not sending, booking or publishing an invitation.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "PAPER INVITATION"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#heading",
+        "value": "Sample garden tea"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#title",
+          "expected": "Sample garden tea"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#align",
+        "value": "right"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "PAPER INVITATION"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#orientation",
+        "value": "Landscape"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "PAPER INVITATION"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#size",
+        "value": "34"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "PAPER INVITATION"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
