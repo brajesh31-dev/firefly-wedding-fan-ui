@@ -1,0 +1,89 @@
+{
+  "component": "moon-reflection",
+  "baseline": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "package": "@brajesh31-dev/firefly-moon-reflection",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "x": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "45",
+        "max": "275",
+        "value": "180"
+      }
+    },
+    "y": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "20",
+        "max": "90",
+        "value": "55"
+      }
+    },
+    "radius": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "8",
+        "max": "20",
+        "value": "15"
+      }
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "pond": {
+      "tag": "svg",
+      "attributes": {
+        "viewbox": "0 0 320 240"
+      }
+    },
+    "moon": {
+      "tag": "circle",
+      "attributes": {
+        "fill": "#ead29b"
+      }
+    },
+    "reflection": {
+      "tag": "ellipse",
+      "attributes": {
+        "fill": "#d8bda1",
+        "opacity": ".75"
+      }
+    },
+    "coords": {
+      "tag": "p",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "x": "input: set horizontal toy coordinate",
+    "y": "input: set vertical offset",
+    "radius": "input: set abstract radius",
+    "reset": "click: restore sample values"
+  },
+  "runtime": "moon-reflection.js",
+  "illustration": "assets/moon-reflection.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
