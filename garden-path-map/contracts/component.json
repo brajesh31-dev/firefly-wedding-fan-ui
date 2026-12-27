@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "component": "garden-path-map",
+  "baselineCommit": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "source": {
+    "entry": "index.html",
+    "script": "garden-path-map.js",
+    "style": "garden-path-map.css",
+    "art": "assets/garden-path-map.webp",
+    "sha256": {
+      "index.html": "8e21f709fd3673f4c0df6c505d791c563235d374d65258e299ea62024dcb060e",
+      "garden-path-map.js": "95251c20360e9bd2195f97029e1f5deff3e5699284a3a4c9bfb9f7d2792bf6bf",
+      "garden-path-map.css": "9363109ce2539bfe0e6496455d10d9253fdcd1d39d26cb91f53e777e95aecd60",
+      "assets/garden-path-map.webp": "e7fa458e57ca78821eee93331f83ddac002b31fa8b625ddde7b686a17e22a705"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/firefly-garden-path-map",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#from",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "from"
+      }
+    },
+    {
+      "selector": "#to",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "to"
+      }
+    },
+    {
+      "selector": "#closed",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "closed",
+        "type": "checkbox"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#edges",
+      "domType": "SVGGElement",
+      "markupAttributes": {
+        "id": "edges"
+      }
+    },
+    {
+      "selector": "#nodes",
+      "domType": "SVGGElement",
+      "markupAttributes": {
+        "id": "nodes"
+      }
+    },
+    {
+      "selector": "#route",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "route",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native endpoints and closed-pond flag recompute shortest route on fixed invented undirected weighted graph; drawing highlights path and mock distance text. Closing pond removes adjacent edges; source=destination remains a zero-distance route even isolated. Unreachable distinct destination displays No route. This is a tiny fictional graph puzzle only, not actual route planning/navigation."
+}
