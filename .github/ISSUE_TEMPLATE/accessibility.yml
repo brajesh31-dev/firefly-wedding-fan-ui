@@ -1,0 +1,24 @@
+
+name: Accessibility or keyboard barrier
+description: Report an actual native interaction access issue.
+title: "[Accessibility]: "
+body:
+  - type: input
+    id: chapter
+    attributes:
+      label: Chapter and exact revision
+    validations:
+      required: true
+  - type: textarea
+    id: barrier
+    attributes:
+      label: Keyboard, focus or announcement barrier
+      description: Expected and observed state using synthetic data.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Browser, viewport, zoom, motion preference, assistive technology
+    validations:
+      required: true
