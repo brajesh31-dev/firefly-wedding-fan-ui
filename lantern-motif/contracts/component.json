@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "component": "lantern-motif",
+  "baselineCommit": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "source": {
+    "entry": "index.html",
+    "script": "lantern-motif.js",
+    "style": "lantern-motif.css",
+    "art": "assets/lantern-motif.webp",
+    "sha256": {
+      "index.html": "49b9e4478f8178e34c66525e26d984a5323361600989cfffc96c67d485d45f4f",
+      "lantern-motif.js": "459ea677e43bce77fc4b40c76892c65b97325f32ef947607e7cb4c36ff3162f8",
+      "lantern-motif.css": "4c0ceca86f449bd36549d61af65b836fa91e2be156b85e3adf24d1be72820ae7",
+      "assets/lantern-motif.webp": "e95ef63115530045c9886b4dc831b6213c02605c34fda82308c9edbe8470e78a"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/firefly-lantern-motif",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#shape",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "shape"
+      }
+    },
+    {
+      "selector": "#n",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "n",
+        "type": "range",
+        "min": "3",
+        "max": "9"
+      }
+    },
+    {
+      "selector": "#shade-color",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "shade-color"
+      }
+    },
+    {
+      "selector": "#save",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "save"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#shade",
+      "domType": "HTMLElement",
+      "markupAttributes": {
+        "id": "shade",
+        "cx": "150",
+        "cy": "126",
+        "rx": "99",
+        "ry": "92",
+        "fill": "#f1cd83",
+        "stroke": "#d7a95c",
+        "stroke-width": "4"
+      }
+    },
+    {
+      "selector": "#motifs",
+      "domType": "SVGGElement",
+      "markupAttributes": {
+        "id": "motifs"
+      }
+    },
+    {
+      "selector": "#lantern",
+      "domType": "SVGSVGElement",
+      "markupAttributes": {
+        "id": "lantern",
+        "xmlns": "http://www.w3.org/2000/svg",
+        "viewbox": "0 0 300 260"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Shape Circle/Diamond/Star, 3–9 repeats and shade color rebuild equally positioned SVG motifs. Motif fill fixed, shade color separate. Export current SVG as lantern-art.svg, not physical lantern construction, lighting or other artwork."
+}
