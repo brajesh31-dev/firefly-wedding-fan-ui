@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "component": "correspondence-tray",
+  "baselineCommit": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "source": {
+    "entry": "index.html",
+    "script": "correspondence-tray.js",
+    "style": "correspondence-tray.css",
+    "art": "assets/correspondence-tray.webp",
+    "sha256": {
+      "index.html": "7b2b9116294b7fd00e4132c92783aa6e1e62c761eae4f88d9919a58387facf46",
+      "correspondence-tray.js": "7528b45289f72f09d700d7ff98fd2bb97e773e29285afe30208df58ca7fa1f44",
+      "correspondence-tray.css": "9e143a94b417d740d19d0ca1037a0685d7cecac6c4e337f4dc6cb0312363e88f",
+      "assets/correspondence-tray.webp": "3ddc68b32860c1573073082411fb21d27f279a7f8a3fdb6c2e83260aa87b7df3"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/firefly-correspondence-tray",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#letter",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "letter"
+      }
+    },
+    {
+      "selector": "#folder",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "folder"
+      }
+    },
+    {
+      "selector": "#file",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "file"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#trays",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "trays",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four fixed invented letters initially in Inbox/Drafts/Filed. Move changes selected letter folder; same-folder request no-op, not snapshot. Successful move snapshots map; Undo restores prior map, disabled empty. Letter text remains fixed, summary always four. No sending, private email or real correspondence."
+}
