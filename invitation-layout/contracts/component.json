@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "component": "invitation-layout",
+  "baselineCommit": "657d1655eafe7e80aedec672a7c7ffe64b8056a8",
+  "source": {
+    "entry": "index.html",
+    "script": "invitation-layout.js",
+    "style": "invitation-layout.css",
+    "art": "assets/invitation-layout.webp",
+    "sha256": {
+      "index.html": "5506bd04fabf99da8f7163fb061ecbd5ec763ba78db6fc4b6f257976e29405b3",
+      "invitation-layout.js": "013570a72c11dddc86400a17dab27b684dd05d0fa927f5e398fda3cf2dd23883",
+      "invitation-layout.css": "bcf93301859bb1d30b74d3a14afa4854afd8f2b7a4c8e4eb37464fae967ee3d2",
+      "assets/invitation-layout.webp": "0bbac84ef947e9aa521d8eb6e164782351a6b8a16972822302e0db90886183b4"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/firefly-invitation-layout",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#heading",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "heading",
+        "maxlength": "40"
+      }
+    },
+    {
+      "selector": "#day",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "day",
+        "type": "date"
+      }
+    },
+    {
+      "selector": "#message",
+      "domType": "HTMLTextAreaElement",
+      "markupAttributes": {
+        "id": "message",
+        "rows": "2",
+        "maxlength": "120"
+      }
+    },
+    {
+      "selector": "#align",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "align"
+      }
+    },
+    {
+      "selector": "#orientation",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "orientation"
+      }
+    },
+    {
+      "selector": "#size",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "size",
+        "type": "range",
+        "min": "20",
+        "max": "40"
+      }
+    },
+    {
+      "selector": "#export",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "export"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#card",
+      "domType": "HTMLElement",
+      "markupAttributes": {
+        "class": "invitation paper",
+        "id": "card"
+      }
+    },
+    {
+      "selector": "#title",
+      "domType": "HTMLHeadingElement",
+      "markupAttributes": {
+        "id": "title"
+      }
+    },
+    {
+      "selector": "#date",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "date"
+      }
+    },
+    {
+      "selector": "#body",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "body"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native heading/date/body/align/orientation/size mirror literal text and CSS values. No validation for empty fields, summary fixed PAPER INVITATION. Export currently rendered values as invitation-layout.json with title/date/body/align/orientation/size. It is not sending, booking or publishing an invitation."
+}
