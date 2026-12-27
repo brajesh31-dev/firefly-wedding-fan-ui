@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/firefly-firefly-pattern",
   "version": "0.1.0",
+  "private": true,
   "description": "Arrange a decorative field of glowing firefly dots by count, hue and spread; pause or resume purely visual animation, respecting reduced motion.",
   "license": "MIT",
   "files": [
