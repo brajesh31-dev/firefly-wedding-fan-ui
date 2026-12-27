@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/firefly-letter-composer",
   "version": "0.1.0",
+  "private": true,
   "description": "Compose a fictional stationery letter with live line and word counts, select a paper tone, and download the actual plain text.",
   "license": "MIT",
   "files": [
