@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/firefly-lantern-motif",
   "version": "0.1.0",
+  "private": true,
   "description": "Decorate a purely illustrative paper lantern with repeated geometric motifs and color; export the original SVG model, not a real lantern construction guide.",
   "license": "MIT",
   "files": [
