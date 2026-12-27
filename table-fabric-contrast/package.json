@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/firefly-table-fabric-contrast",
   "version": "0.1.0",
+  "private": true,
   "description": "Compare a digital place-card ink and paper color using an exact WCAG contrast ratio and live text specimen.",
   "license": "MIT",
   "files": [
