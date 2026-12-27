@@ -30,9 +30,9 @@ Open [index.html](index.html) or serve the authorized source folder. The deferre
 
 ## Distribution and rights
 
-Proposed strict v0.1.0 exact original JS/CSS plus package metadata/software license only. Excludes HTML, artwork, neutral substitutes, examples, fixtures, types, media. Requires compatible authorized host markup. Actual publication pending; public npm submission deferred.
+Verified GitHub strict v0.1.0 exact original JS/CSS plus package metadata/software license only. Excludes HTML, artwork, neutral substitutes, examples, fixtures, types, media. Requires compatible authorized host markup. GitHub package and named release verified; public npm submission deferred.
 
-Only after verified actual publication, visibility and authentication:
+With appropriate GitHub Packages authentication, install the verified edition:
 
 ```sh
 npm install @brajesh31-dev/firefly-correspondence-tray@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
